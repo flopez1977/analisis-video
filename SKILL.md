@@ -94,6 +94,13 @@ El script imprime en stdout la ruta del informe generado.
 Ficha rápida · Estética y dirección · Ritmo y montaje · Transcripción ·
 Música y diseño sonoro · Desglose plano a plano · Texto en pantalla · Lectura narrativa.
 
+### Si preguntan «¿esto es IA o está rodado?» o «¿cómo lo rehago?»
+
+Lee `references/procedencia-y-rehacer.md` y añade al desglose plano a plano la clase de
+cada plano (rodado, IA, 3D, código, captura…), los retoques de IA que se vean y, si lo
+piden, el plan para rehacerlo. Se decide **mirando los fotogramas en local**: si no basta,
+se dice «por confirmar» con la pista que falta, nunca se sube el vídeo a un tercero por eso.
+
 ## Requisitos
 
 Todo esto lo verifica `--comprobar`, así que no hace falta que lo compruebes a mano.
